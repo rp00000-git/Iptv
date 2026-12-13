@@ -7,9 +7,8 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlis
 https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8
 #EXTINF:-1 tvg-id="ערוץ.14.HD.il" tvg-logo="https://i.imgur.com/Iq2Kb69.png" group-title="ישראל",Now 14 (1080p)
 https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-id="מוסיקה.24.il" tvg-logo="https://i.imgur.com/WLs67QI.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="ישראל",Channel 24 (Israel) (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/42/index.m3u8
+#EXTINF:-1 tvg-id="מוסיקה.24.il" tvg-logo="https://i.imgur.com/WLs67QI.png" group-title="ישראל",Channel 24 (Israel)
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/music24/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="FOOD.NETWORK.HD.il" tvg-logo="https://images.open-epg.com/x1723.png" group-title="ישראל",Food Channel (1080p)
 http://str2.iptvhd.ru:8080/FoodChannel/index.m3u8
 #EXTINF:-1 tvg-id="GOOD.LIFE+.il" tvg-logo="https://cdn.epg.one/img2/2686.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="ישראל",Good Life (576p)
