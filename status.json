@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-18T08:09:17.242472+00:00",
+  "updated_utc": "2026-12-19T07:50:21.349898+00:00",
   "israel_channels": 9,
-  "streams_checked": 88,
+  "streams_checked": 87,
   "english_active": 47,
   "adult_active": 24,
   "total": 80,
-  "backup_streams": 1,
+  "backup_streams": 0,
   "missing_channels": []
 }
